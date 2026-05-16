@@ -1,0 +1,19 @@
+{
+    "@context": [
+        "https://www.w3.org/2018/credentials/v1",
+        "https://purl.imsglobal.org/vocab/clr/v2.0/"
+    ],
+    "id": "urn:uuid:58a73f35-6424-49c5-8a8b-71f69d1b0d74",
+    "type": [
+        "VerifiableCredential",
+        "UniversityTranscript"
+    ],
+    "issuer": "did:ethr:0xUniversityAddress",
+    "issuanceDate": "2026-05-08T10:00:00Z",
+    "credentialSubject": {
+        "id": "did:ethr:0xStudentAddress",
+        "name": "D.G.K.V. Jayasinghe",
+        "degree": "B.Sc. Eng (Hons)",
+        "overallGPA": "3.82"
+    }
+}
